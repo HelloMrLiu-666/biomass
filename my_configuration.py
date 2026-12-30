@@ -5,12 +5,7 @@ from dataclasses import dataclass,field
 class my_Config:
     img_channel: int=3 #corresponding to dinov2 giant
     img_size: int=518 #corresponding to dinov2 giant
-    # model_path: str="hf-hub:timm/vit_giant_patch14_dinov2.lvd142m"
 
-
-    #this is for local training
-    model_path: str='vit_giant_patch14_dinov2.lvd142m'
-    snapshot_path: str='E:\Jupyter Notebooks for AI\Real Projects\Image2Biomass(my implementation)\checkpoints'
     save_every: int=5
 
     #following list order must match the output of the model!!!!!
@@ -38,17 +33,22 @@ class my_Config:
     num_workers: int=4
 
 
-    #this is for local training
-    source_train_csv_path="E:/Jupyter Notebooks for AI\Real Projects/Image2Biomass(my implementation)/dataset/train.csv"
-    target_train_csv_path="E:/Jupyter Notebooks for AI/Real Projects/Image2Biomass(my implementation)/dataset/my_train.csv"
-    img_dir="E:/Jupyter Notebooks for AI/Real Projects/Image2Biomass(my implementation)/dataset"
+    # #this is for local training
+    # source_train_csv_path="E:/Jupyter Notebooks for AI\Real Projects/Image2Biomass(my implementation)/dataset/train.csv"
+    # target_train_csv_path="E:/Jupyter Notebooks for AI/Real Projects/Image2Biomass(my implementation)/dataset/my_train.csv"
+    # img_dir="E:/Jupyter Notebooks for AI/Real Projects/Image2Biomass(my implementation)/dataset"
+    # model_path: str='vit_giant_patch14_dinov2.lvd142m'
+    # snapshot_path: str='E:\Jupyter Notebooks for AI\Real Projects\Image2Biomass(my implementation)\checkpoints'
 
-''' 
+
+
     #this is for kaggle training
     source_train_csv_path="/kaggle/input/competitions/csiro-biomass/train.csv"
     target_train_csv_path="/kaggle/working/my_train.csv"
     img_dir="/kaggle/input/competitions/csiro-biomass"
-'''
+    model_path: str="hf-hub:timm/vit_giant_patch14_dinov2.lvd142m"
+    snapshot_path: str="/kaggle/working"
+
 
 
 
