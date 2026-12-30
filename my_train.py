@@ -283,3 +283,7 @@ def main():
     trainer = Trainer(model,train_data,optimizer,loss_func,config,scheduler)
     trainer.train()
     destroy_process_group()
+
+
+def hahaha():
+    print("hahaha")
