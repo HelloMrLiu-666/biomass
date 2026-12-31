@@ -273,7 +273,7 @@ def prepare_dataloader(config, csv_path, transform):
 
 def main():
 
-    print("hahaha")
+    print("hahaha")  
     config=my_Config()
     ddp_setup()
     model, optimizer,scheduler,loss_func = load_train_objs(config)
