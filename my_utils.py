@@ -74,6 +74,11 @@ def process_csv_file(source_path, target_path):
     dataFrame.to_csv(target_path)
 
 
+def hahaha():
+    print("hahaha")
+
+
+
 # if __name__ == "__main__":
     '''
     #the test code for weighted_biomass_loss
