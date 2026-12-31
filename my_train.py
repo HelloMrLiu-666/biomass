@@ -272,19 +272,21 @@ def prepare_dataloader(config, csv_path, transform):
 
 
 def main():
-    # config=my_Config()
-    # ddp_setup()
-    # model, optimizer,scheduler,loss_func = load_train_objs(config)
-
-    # #prepare the dataloader
-    # transform=get_train_transforms(config)
-    # train_data =prepare_dataloader(config, config.target_train_csv_path, transform)
-
-    # trainer = Trainer(model,train_data,optimizer,loss_func,config,scheduler)
-    # trainer.train()
-    # destroy_process_group()
 
     print("hahaha")
+    config=my_Config()
+    ddp_setup()
+    model, optimizer,scheduler,loss_func = load_train_objs(config)
+
+    #prepare the dataloader
+    transform=get_train_transforms(config)
+    train_data =prepare_dataloader(config, config.target_train_csv_path, transform)
+
+    trainer = Trainer(model,train_data,optimizer,loss_func,config,scheduler)
+    trainer.train()
+    destroy_process_group()
+
+
 
 
 def hahaha():
