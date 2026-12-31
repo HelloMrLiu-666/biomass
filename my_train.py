@@ -289,3 +289,7 @@ def main():
 
 def hahaha():
     print("hahaha")
+
+
+if __name__ == "__main__":
+    main()
